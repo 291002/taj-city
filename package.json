@@ -1,0 +1,9 @@
+{
+  "name": "taj-city-operations-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Taj City Operations Dashboard — vanilla HTML/CSS/JS prototype with simulated readings",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
