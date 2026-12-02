@@ -1,4 +1,6 @@
 *.bak*
 node_modules/
+public/
+.vercel/
 .DS_Store
 Thumbs.db

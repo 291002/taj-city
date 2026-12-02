@@ -4,6 +4,7 @@
   "private": true,
   "description": "Taj City Operations Dashboard — vanilla HTML/CSS/JS prototype with simulated readings",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.js",
+    "build": "node build.js"
   }
 }
